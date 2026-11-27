@@ -256,3 +256,7 @@ Each failure mode has one fixed response, so no session is spent deciding what t
 | A week slips | Gates keep their order and the dates move. Claude re-dates the roadmap at the weekly review. |
 | A gate fails | One extra Session B on the same target, then move on with the gap logged. |
 | Week 6 ends below level 3 somewhere | Week 7 is rebuild-only sessions on those competencies. |
+
+## Licence
+
+This plan is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and share it, including commercially, as long as you credit the source. See [LICENSE](LICENSE).
